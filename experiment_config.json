@@ -1,0 +1,20 @@
+{
+    "experiment_name": "Weighted DistilBERT",
+    "random_seed": 42,
+    "base_model": "distilbert-base-uncased",
+    "device": "CPU",
+    "num_classes": 3,
+    "class_names": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ],
+    "training_samples": 1008,
+    "validation_samples": 216,
+    "testing_samples": 216,
+    "learning_rate": 2e-05,
+    "batch_size": 8,
+    "max_length": 128,
+    "epochs": 3,
+    "loss_function": "Class-weighted Cross Entropy"
+}
