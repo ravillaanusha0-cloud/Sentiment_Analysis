@@ -7,3 +7,4 @@ seaborn
 openpyxl
 torch
 transformers
+plotly
