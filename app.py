@@ -262,7 +262,74 @@ def apply_theme(name):
         }}
 
         .stTextArea textarea::placeholder {{
-            color: #D0C1CC !important;
+            color: #E8DDE5 !important;
+            -webkit-text-fill-color: #E8DDE5 !important;
+            opacity: 1 !important;
+        }}
+
+        /* Brighter, more readable text in all input controls */
+        .stTextInput input,
+        .stTextArea textarea,
+        [data-baseweb="input"] input,
+        [data-baseweb="textarea"] textarea {{
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+            background-color: #292832 !important;
+            caret-color: #FFFFFF !important;
+            border: 1px solid #B98CA5 !important;
+        }}
+
+        .stTextInput input::placeholder,
+        .stTextArea textarea::placeholder,
+        [data-baseweb="input"] input::placeholder,
+        [data-baseweb="textarea"] textarea::placeholder {{
+            color: #E8DDE5 !important;
+            -webkit-text-fill-color: #E8DDE5 !important;
+            opacity: 1 !important;
+        }}
+
+        /* Select boxes and dropdown choices */
+        [data-baseweb="select"] > div {{
+            background-color: #292832 !important;
+            border-color: #B98CA5 !important;
+        }}
+
+        [data-baseweb="select"] input,
+        [data-baseweb="select"] div,
+        [data-baseweb="select"] span {{
+            color: #FFFFFF !important;
+        }}
+
+        [role="listbox"],
+        [role="option"] {{
+            background-color: #292832 !important;
+            color: #FFFFFF !important;
+        }}
+
+        [role="option"]:hover {{
+            background-color: #51404B !important;
+            color: #FFFFFF !important;
+        }}
+
+        /* Bulk CSV uploader: brighter instructions and file names */
+        [data-testid="stFileUploader"],
+        [data-testid="stFileUploader"] section,
+        [data-testid="stFileUploader"] small,
+        [data-testid="stFileUploader"] span,
+        [data-testid="stFileUploader"] p {{
+            color: #493442 !important;
+        }}
+
+        [data-testid="stFileUploader"] button {{
+            color: #FFFFFF !important;
+            background-color: #8F5574 !important;
+            border: 1px solid #8F5574 !important;
+        }}
+
+        /* Data preview and result tables */
+        [data-testid="stDataFrame"] *,
+        [data-testid="stTable"] * {{
+            color: #493442 !important;
         }}
 
         /* Info, warning, success and error message readability */
